@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Enterprise AI Knowledge Assistant (RAG Demo)
 
 An educational, **read-only** RAG assistant with document ingestion, Pinecone retrieval, OpenAI answer generation, FastAPI, Streamlit, a simple intent router, and basic retrieval evaluation. Sample policies are **synthetic**, not real health or human services guidance.
@@ -64,3 +65,6 @@ git push -u origin main
 - No authentication, authorization, tenant isolation, per-document ACL filtering, or PHI safeguards are implemented. **Do not deploy with private or regulated data.**
 - Never commit `.env`, tokens, private documents, or real employee/patient data.
 - Retrieved citations identify source documents but are not independently verified claims.
+=======
+# enterprise-ai-rag-assistant
+>>>>>>> 99859c1a140f4dc2ddca8740ebb34a504863195c
