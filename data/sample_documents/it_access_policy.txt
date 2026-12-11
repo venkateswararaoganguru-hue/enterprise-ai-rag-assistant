@@ -1,0 +1,2 @@
+DEMO IT ACCESS POLICY (SYNTHETIC DATA)
+Employees request application access by submitting an IT help desk request with the application name, business justification, and manager approval. IT reviews the request before granting access. Never share passwords.

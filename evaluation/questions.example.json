@@ -1,0 +1,4 @@
+[
+  {"question": "How do I request application access?", "relevant_sources": ["it_access_policy.txt"]},
+  {"question": "How should employees handle sensitive information?", "relevant_sources": ["data_handling_policy.txt"]}
+]

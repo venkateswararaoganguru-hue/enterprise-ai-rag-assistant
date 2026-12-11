@@ -1,0 +1,2 @@
+DEMO DATA HANDLING POLICY (SYNTHETIC DATA)
+Employees must not place personal health information or confidential records into unapproved systems. Use approved storage, minimum necessary access, and report suspected incidents to the security team. This fictional policy is for software demonstration only.
