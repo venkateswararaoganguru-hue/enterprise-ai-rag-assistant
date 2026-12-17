@@ -1,7 +1,6 @@
 """Small manual retrieval evaluation with labeled relevant source filenames."""
 import json
 from pathlib import Path
-from app.vector_store import get_vector_store
 
 def recall_at_k(candidates, relevant):
     if not relevant:
@@ -14,6 +13,7 @@ def main():
         print("Create evaluation/questions.json from the example in README.md")
         return
     cases = json.loads(path.read_text(encoding="utf-8"))
+    from app.vector_store import get_vector_store
     store = get_vector_store()
     scores = []
     for case in cases:

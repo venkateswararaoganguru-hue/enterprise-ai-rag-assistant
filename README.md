@@ -1,13 +1,12 @@
-<<<<<<< HEAD
 # Enterprise AI Knowledge Assistant (RAG Demo)
 
-An educational, **read-only** RAG assistant with document ingestion, Pinecone retrieval, OpenAI answer generation, FastAPI, Streamlit, a simple intent router, and basic retrieval evaluation. Sample policies are **synthetic**, not real health or human services guidance.
+An educational, **read-only** RAG assistant with document ingestion, Pinecone retrieval, Gemini answer generation (via LangChain), FastAPI, Streamlit, a simple intent router, and basic retrieval evaluation. Sample policies are **synthetic**, not real health or human services guidance.
 
 ## Architecture
-Local PDF/TXT/MD → loader → chunker → MiniLM embeddings (384 dimensions) → Pinecone → similarity retrieval → OpenAI LLM → cited answer.
+Local PDF/TXT/MD → loader → chunker → MiniLM embeddings (384 dimensions) → Pinecone → similarity retrieval → Gemini LLM → cited answer.
 
 ## Setup
-Requires Python 3.11+, a Pinecone account and OpenAI API access (may incur charges).
+Requires Python 3.11+, a Pinecone account and Google Gemini API access (may incur charges).
 
 ```bash
 python -m venv .venv
@@ -16,7 +15,7 @@ pip install -r requirements.txt
 cp .env.example .env  # On Windows: copy .env.example .env
 ```
 
-Fill in `PINECONE_API_KEY`, `OPENAI_API_KEY`, and `PINECONE_INDEX_NAME` in `.env`. In Pinecone, **create a dense index with dimension 384 and cosine metric** before ingestion. Index configuration must match the embedding model.
+Fill in `PINECONE_API_KEY`, `GOOGLE_API_KEY`, and `PINECONE_INDEX_NAME` in `.env`. In Pinecone, **create a dense index with dimension 384 and cosine metric** before ingestion. Index configuration must match the embedding model.
 
 ```bash
 python -m ingestion.ingest
@@ -65,6 +64,12 @@ git push -u origin main
 - No authentication, authorization, tenant isolation, per-document ACL filtering, or PHI safeguards are implemented. **Do not deploy with private or regulated data.**
 - Never commit `.env`, tokens, private documents, or real employee/patient data.
 - Retrieved citations identify source documents but are not independently verified claims.
-=======
-# enterprise-ai-rag-assistant
->>>>>>> 99859c1a140f4dc2ddca8740ebb34a504863195c
+
+## Portfolio note
+
+Built as a portfolio implementation with synthetic sample policies to
+demonstrate enterprise RAG architecture. It is not employer code and contains
+no employer or customer data. See
+[my profile](https://github.com/venkateswararaoganguru-hue) for related
+projects on agentic workflows, LLM evaluation, fraud detection,
+recommendations, and MLOps.

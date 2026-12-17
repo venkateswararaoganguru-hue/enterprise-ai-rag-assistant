@@ -1,3 +1,4 @@
+"""Manual Pinecone retrieval check. Requires Pinecone credentials; not a unit test."""
 from app.vector_store import get_vector_store
 
 # Connect to Pinecone

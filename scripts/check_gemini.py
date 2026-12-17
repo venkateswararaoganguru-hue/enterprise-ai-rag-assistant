@@ -1,3 +1,4 @@
+"""Manual Gemini integration check. Requires GOOGLE_API_KEY; not a unit test."""
 import os
 
 from dotenv import load_dotenv
